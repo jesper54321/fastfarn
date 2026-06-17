@@ -1,0 +1,5 @@
+## Interface: 30300
+## Title: FastFarm
+## Notes: Automated LFG Teleport, Reset, and Re-queue loop.
+## Author: Custom
+FastFarm.lua
